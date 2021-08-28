@@ -27,6 +27,15 @@
  - Wiederherstellungspunkt setzen
  - Welt-Einstellungen
 
+# Ausführen
+ - Start
+ - Schritt
+ - Pause
+ - Stop
+ - Geschwindigkeit erhöhen
+ - Geschwindigkeit verringern
+ - Welt zurücksetzen beim Ausführen
+
 # Hilfe
  - Dokumentation
  - Info
